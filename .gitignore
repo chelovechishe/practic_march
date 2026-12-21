@@ -1,0 +1,12 @@
+# Кэш и локальные файлы Visual Studio
+.vs/
+*.vsidx
+
+# Результаты сборки
+bin/
+obj/
+
+# Пользовательские файлы
+*.suo
+*.user
+*.userosscache
